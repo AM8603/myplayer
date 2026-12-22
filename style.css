@@ -1,55 +1,117 @@
 
 body {
-    background-color: #050303;
+    background: #080808;
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 30px;
+    color: white;
 }
 
-.container {
-    background-color: rgb(22, 17, 17);
-    max-width: 700px;
-    margin: auto;
+.player-container {
+    max-width: 850px;
+    margin: 30px auto;
     padding: 25px;
+    background: #151515;
+    border-radius: 16px;
     text-align: center;
-    border-radius: 12px;
 }
 
 h1 {
-    color: #e01313;
+    color: #e50914;
+    margin-bottom: 25px;
 }
 
-p {
-    color: rgb(240, 238, 238);
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    background: black;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
 }
 
-input {
-    width: 65%;
-    padding: 12px;
-    border: 1px solid #cccccc;
-    border-radius: 6px;
+.video-wrapper video {
+    width: 100%;
+    display: block;
 }
 
-button {
-    padding: 12px 18px;
-    background-color: #2563eb;
+/* Control panel */
+
+.controls {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 25px 15px 12px;
+
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.95)
+    );
+}
+
+/* Timeline */
+
+#progressBar {
+    width: 100%;
+    height: 5px;
+    cursor: pointer;
+    accent-color: #e50914;
+    display: block;
+    margin-bottom: 12px;
+}
+
+/* Buttons and time */
+
+.control-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.controls button {
+    background: transparent;
     color: white;
     border: none;
-    border-radius: 6px;
+    font-size: 22px;
     cursor: pointer;
+    padding: 5px;
 }
 
-button:hover {
-    background-color: #1d4ed8;
+.controls button:hover {
+    color: #e50914;
 }
 
-.video-box {
-    margin-top: 25px;
+#currentTime,
+#duration {
+    font-size: 13px;
+    color: white;
 }
 
-iframe {
-    width: 100%;
-    height: 350px;
-    border: none;
-    border-radius: 10px;
+#volumeControl {
+    width: 90px;
+    accent-color: #e50914;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .player-container {
+        padding: 12px;
+    }
+
+    .control-buttons {
+        gap: 7px;
+    }
+
+    #volumeControl {
+        width: 55px;
+    }
+
 }
