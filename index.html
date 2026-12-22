@@ -18,9 +18,16 @@
 
             <video id="myVideo">
                 <source src="sample.mp4" type="video/mp4">
+ <track
+        id="captionTrack"
+        kind="captions"
+        src="captions.vtt"
+        srclang="en"
+        label="English"
+    >
                 Your browser does not support HTML video.
             </video>
-
+<button id="bigPlayBtn" class="big-play-btn">▶</button>
             <div class="controls">
 
                 <input
@@ -31,34 +38,55 @@
                     max="100"
                 >
 
-                <div class="control-buttons">
+           
+<div class="control-buttons">
 
-                    <button id="playPauseBtn">▶</button>
+    <button id="playPauseBtn">▶</button>
 
-                    <span id="currentTime">0:00</span>
+    <span id="currentTime">0:00</span>
+    <span>/</span>
+    <span id="duration">0:00</span>
 
-                    <span>/</span>
+    <input
+        type="range"
+        id="volumeControl"
+        min="0"
+        max="1"
+        step="0.1"
+        value="1"
+    >
 
-                    <span id="duration">0:00</span>
+    <button id="pipBtn" title="Picture in Picture">▣</button>
 
-                    <input
-                        type="range"
-                        id="volumeControl"
-                        min="0"
-                        max="1"
-                        step="0.1"
-                        value="1"
-                    >
+    <button id="settingsBtn" title="Settings">⚙</button>
 
-                    <button id="fullscreenBtn">⛶</button>
+    <button id="fullscreenBtn" title="Fullscreen">⛶</button>
 
-                </div>
+</div>
 
-            </div>
+<div class="settings-menu" id="settingsMenu">
 
-        </div>
+    <h3>Player Settings</h3>
 
-    </div>
+    <label for="speedControl">Playback Speed</label>
+
+    <select id="speedControl">
+        <option value="0.5">0.5x</option>
+        <option value="0.75">0.75x</option>
+        <option value="1" selected>Normal (1x)</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
+        <option value="1.75">1.75x</option>
+        <option value="2">2x</option>
+    </select>
+
+    <button id="captionsBtn">Turn Captions On</button>
+<button id="downloadBtn">⬇ Download Video</button>
+
+</div>
+</div>
+</div>
+
 
     <script src="custom-player.js"></script>
 
