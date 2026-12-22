@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Video Player</title>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Netmirror</h1>
+
+        <p>Watch your favorite videos</p>
+
+        <input
+            type="text"
+            id="videoURL"
+            placeholder="Enter YouTube embed URL"
+        >
+
+        <button id="playButton">LOAD VIDEO</button>
+<p id="message"></p>
+
+        <div class="video-box">
+
+           <iframe
+    id="videoPlayer"
+    src="https://www.youtube.com/embed/aqz-KE-bpKQ"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+</iframe>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
